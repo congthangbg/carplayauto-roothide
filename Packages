@@ -1,0 +1,19 @@
+Package: com.hobang.carplay
+Name: Carplay Auto
+Description: Carplay Auto - CarPlay Cockpit sieu nhe cho iOS Jailbreak (Sileo). Ho tro chay ung dung iPhone tren man hinh zin CarPlay, 6 kieu chia man hinh + Setup gan nhat, man hinh chao, GPS toc do, Ngủ sau tiet kiem pin va che do LITE cho may RAM 2GB.
+Maintainer: Carplay Auto
+Author: Carplay Auto
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader
+Tag: compatible_min::ios13.0, compatible_max::ios18.9
+Icon: https://congthangbg.github.io/carplayauto-roothide/CydiaIcon.png
+SileoDepiction: https://congthangbg.github.io/carplayauto-roothide/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.6.39-9
+Installed-Size: 1192
+Filename: debs/CarplayAuto_1.6.39-9_roothide.deb
+Size: 505212
+MD5sum: 1933d4004ec9c1ac19a4a0b035377225
+SHA1: 39bdac8f187ee7b119bedd7638f387ebbeacdc0d
+SHA256: 115da3283ff9beb8c7c149dfb52c50d0467eb1d1035be3d5e52337805bcf2a6a
+

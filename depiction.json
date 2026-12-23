@@ -1,0 +1,52 @@
+{
+ "minVersion": "0.1",
+ "tintColor": "#0F8A55",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Giới thiệu",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Carplay Auto v1.6.39",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Chia màn hình CarPlay trên màn hình zin ô tô, dành cho iPhone đã jailbreak.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Mở ứng dụng iPhone (YouTube, Google Maps, Vietmap, Zalo, Spotify...) lên màn hình CarPlay.\n- 6 kiểu chia màn hình, kéo vách ngăn để đổi cỡ, ứng dụng co giãn theo ô.\n- Ô vuông góc, sát mép, rộng tối đa.\n- Mở lại kiểu chia màn gần nhất bằng 1 chạm.\n- Đồng hồ tốc độ GPS, tự ghim vị trí đỗ xe.\n- Chế độ LITE cho máy RAM 2GB.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Tùy chỉnh trong **Cài đặt → Carplay Auto**. Cần Respring sau khi cài.",
+     "useSpacing": true
+    }
+   ]
+  },
+  {
+   "tabname": "Phiên bản",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.6.39-9",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Logo và phần giới thiệu mới trong Sileo.\n- Logo màn chào, nút nổi và biểu tượng Cài đặt mới.\n- Ứng dụng co giãn theo ô khi kéo vách ngăn.\n- Bỏ bo góc, bỏ lề, bỏ thanh tên bài hát.\n- Nút Siri trên thanh Dock mặc định tắt.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

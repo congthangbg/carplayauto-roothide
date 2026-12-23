@@ -1,0 +1,19 @@
+Origin: Carplay Auto RootHide
+Label: Carplay Auto RootHide
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64e
+Components: main
+Description: Nguon cai dat Carplay Auto RootHide
+Date: Wed, 23 Dec 2026 04:47:34 GMT
+MD5Sum:
+ dd373fe2a305b2319f58364fba6a3a59 933 Packages
+ 59b8d23ac77c109dd4e0ffcd64745502 596 Packages.gz
+ 74671871ec1e848393e2b94845719561 680 Packages.bz2
+ 499848374bae9c3223ebdbc6e46216c2 672 Packages.xz
+SHA256:
+ 1100886de032ebcb451baca7f25edfd3e323d7abb5cd1dd631efca99b42c965a 933 Packages
+ 2ddf29ce492361b78e0f66051e759e2bf43c3fd4751d0e32e7a7766d75ea3cb2 596 Packages.gz
+ 24f40f92c1ec6b667c404466b73c8f27ebbf67fbd6048e014c88c5ffe5ac9b56 680 Packages.bz2
+ 0251c95568f0aba4ad1e1392dfe87bc411fb3c39143f439006a5c10c48d89d7b 672 Packages.xz
