@@ -19,7 +19,20 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- Mở ứng dụng iPhone (YouTube, Google Maps, Vietmap, Zalo, Spotify...) lên màn hình CarPlay.\n- 6 kiểu chia màn hình, kéo vách ngăn để đổi cỡ, ứng dụng co giãn theo ô.\n- Ô vuông góc, sát mép, rộng tối đa.\n- Mở lại kiểu chia màn gần nhất bằng 1 chạm.\n- Đồng hồ tốc độ GPS, tự ghim vị trí đỗ xe.\n- Chế độ LITE cho máy RAM 2GB.",
+     "markdown": "- Mở ứng dụng iPhone (YouTube, Google Maps, Vietmap, Zalo, Spotify...) lên màn hình CarPlay.\n- 6 kiểu chia màn hình, kéo vách ngăn để đổi cỡ, ứng dụng co giãn theo ô.\n- Ô vuông góc, sát mép, rộng tối đa.\n- Mở lại kiểu chia màn gần nhất bằng 1 chạm.\n- Bong bóng tốc độ, cảnh báo quá tốc độ bằng giọng nói, camera và biển báo.\n- Bàn phím riêng kín bề ngang ô, gõ được tiếng Việt Telex.\n- Đồng hồ tốc độ GPS, tự ghim vị trí đỗ xe.\n- Chế độ LITE cho máy RAM 2GB.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Tương thích",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **iOS 15.0 đến 16.7** (jailbreak RootHide).\n- **iPhone 6s đến iPhone X** (chip A9 đến A11).\n- Bản RootHide này chưa thử trên máy thật. Bản rootless cùng tính năng đã thử trên iOS 15.8.3.\n- iPhone XS trở lên: chưa hỗ trợ đầy đủ.",
      "useSpacing": true
     },
     {
@@ -38,12 +51,20 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
-     "title": "1.6.39-13",
+     "title": "1.6.39-33",
      "useBoldText": true
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- Logo và phần giới thiệu mới trong Sileo.\n- Logo màn chào, nút nổi và biểu tượng Cài đặt mới.\n- Ứng dụng co giãn theo ô khi kéo vách ngăn.\n- Bỏ bo góc, bỏ lề, bỏ thanh tên bài hát.\n- Nút Siri trên thanh Dock mặc định tắt.",
+     "markdown": "- Bong bóng tốc độ, cảnh báo quá tốc độ, camera và biển báo (VietMap Live, AI Maps, Navitel, GOFA, Waze).\n- Bàn phím mới kín bề ngang ô, gõ Telex.\n- TikTok tự chuyển video, đổi video bằng phím vô lăng.\n- Link vị trí trong Zalo mở chỉ đường trên xe.\n- Sửa lỗi sai khung và nháy hình khi máy có cài CarBridge.\n- Ghi rõ phiên bản iOS và máy hỗ trợ.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Giọng nói tạo bằng Piper, dữ liệu giọng VAIS-1000 (CC BY 4.0).",
      "useSpacing": true
     }
    ]
