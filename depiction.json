@@ -51,12 +51,12 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
-     "title": "1.6.39-45",
+     "title": "1.6.39-46",
      "useBoldText": true
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- Dùng iPhone làm chuột cho xe không có màn cảm ứng, bấm được cả trong Carplay Auto và màn CarPlay gốc.\n- Kéo được logo Carplay Auto ở màn CarPlay gốc và nhớ chỗ đặt.\n- Đọc biển giới hạn của Navitel (thử nghiệm).\n- Nút Khớp ô cho Grab Driver và Tài xế Xanh.\n- Ô chọn ứng dụng: biểu tượng nhỏ hơn 40 %, có thanh kéo bên phải.\n- Bong bóng mặc định là viên dọc, cỡ 80 %.\n- Danh sách ứng dụng ở ô vuông: bấm Sửa để tích chọn ứng dụng muốn hiện.\n- Ứng dụng không nạp được tweak vẫn thu phóng vừa ô.\n- Bong bóng tốc độ, cảnh báo quá tốc độ, camera và biển báo (VietMap Live, AI Maps, Navitel, GOFA, Waze).\n- Bàn phím mới kín bề ngang ô, gõ Telex.\n- TikTok tự chuyển video, đổi video bằng phím vô lăng.\n- Link vị trí trong Zalo mở chỉ đường trên xe.\n- Sửa lỗi sai khung và nháy hình khi máy có cài CarBridge.\n- Ghi rõ phiên bản iOS và máy hỗ trợ.",
+     "markdown": "- Bảng chia màn hình dùng hình vẽ thay cho chữ.\n- Dùng iPhone làm chuột cho xe không có màn cảm ứng, bấm được cả trong Carplay Auto và màn CarPlay gốc.\n- Kéo được logo Carplay Auto ở màn CarPlay gốc và nhớ chỗ đặt.\n- Đọc biển giới hạn của Navitel (thử nghiệm).\n- Nút Khớp ô cho Grab Driver và Tài xế Xanh.\n- Ô chọn ứng dụng: biểu tượng nhỏ hơn 40 %, có thanh kéo bên phải.\n- Bong bóng mặc định là viên dọc, cỡ 80 %.\n- Danh sách ứng dụng ở ô vuông: bấm Sửa để tích chọn ứng dụng muốn hiện.\n- Ứng dụng không nạp được tweak vẫn thu phóng vừa ô.\n- Bong bóng tốc độ, cảnh báo quá tốc độ, camera và biển báo (VietMap Live, AI Maps, Navitel, GOFA, Waze).\n- Bàn phím mới kín bề ngang ô, gõ Telex.\n- TikTok tự chuyển video, đổi video bằng phím vô lăng.\n- Link vị trí trong Zalo mở chỉ đường trên xe.\n- Sửa lỗi sai khung và nháy hình khi máy có cài CarBridge.\n- Ghi rõ phiên bản iOS và máy hỗ trợ.",
      "useSpacing": true
     },
     {

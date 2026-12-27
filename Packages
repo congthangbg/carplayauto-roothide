@@ -9,11 +9,11 @@ Tag: compatible_min::ios15.0, compatible_max::ios16.7
 Icon: https://congthangbg.github.io/carplayauto-roothide/CydiaIcon.png
 SileoDepiction: https://congthangbg.github.io/carplayauto-roothide/depiction.json
 Architecture: iphoneos-arm64e
-Version: 1.6.39-45
+Version: 1.6.39-46
 Installed-Size: 1192
-Filename: debs/CarplayAuto_1.6.39-45_roothide.deb
-Size: 1447414
-MD5sum: 83c255abb74b938379858bfb0f196295
-SHA1: 29edd4089a4c7c135ed73b980dd8584ac1799d9f
-SHA256: 03533466e46e1b6dc5ffd1afe6546c9b7fefd1d01fd00555196b59c6703ba5b5
+Filename: debs/CarplayAuto_1.6.39-46_roothide.deb
+Size: 1450918
+MD5sum: 5097d2d6f7ff4e3f486df208d0517e52
+SHA1: 3659c54dc4ee028f7143ce66b745d701d0d7af85
+SHA256: 98780c38cb87271b4a27589b66e969d91955ecc99427ffd94775917f75c79de5
 
