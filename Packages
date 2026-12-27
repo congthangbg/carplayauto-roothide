@@ -1,6 +1,6 @@
 Package: com.hobang.carplay
 Name: Carplay Auto
-Description: Carplay Auto - chia màn hình CarPlay trên màn hình zin ô tô cho iPhone đã jailbreak. Hỗ trợ iOS 15.0 đến 16.7, iPhone 6s đến iPhone X. Bản RootHide, chưa thử trên máy.
+Description: Carplay Auto - chia màn hình CarPlay trên màn hình zin ô tô cho iPhone đã jailbreak. Hỗ trợ iOS 15.0 đến 16.7, iPhone 6s đến iPhone X. Bản RootHide, đã thử trên iOS 15.8.5.
 Maintainer: Carplay Auto
 Author: Carplay Auto
 Section: Tweaks
@@ -9,11 +9,11 @@ Tag: compatible_min::ios15.0, compatible_max::ios16.7
 Icon: https://congthangbg.github.io/carplayauto-roothide/CydiaIcon.png
 SileoDepiction: https://congthangbg.github.io/carplayauto-roothide/depiction.json
 Architecture: iphoneos-arm64e
-Version: 1.6.39-33
+Version: 1.6.39-45
 Installed-Size: 1192
-Filename: debs/CarplayAuto_1.6.39-33_roothide.deb
-Size: 1375668
-MD5sum: 1319b478a3eab5f31f5df936bf5cf10b
-SHA1: 6271bc78274b0a6c1f535a93d3ad995cffd0269f
-SHA256: 69e85ff12c79130a21f1a4e3825e1fdb976abc788a1ebf1719477a1199fbb138
+Filename: debs/CarplayAuto_1.6.39-45_roothide.deb
+Size: 1447414
+MD5sum: 83c255abb74b938379858bfb0f196295
+SHA1: 29edd4089a4c7c135ed73b980dd8584ac1799d9f
+SHA256: 03533466e46e1b6dc5ffd1afe6546c9b7fefd1d01fd00555196b59c6703ba5b5
 
