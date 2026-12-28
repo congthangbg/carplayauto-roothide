@@ -1,0 +1,52 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.1",
+ "tintColor": "#0A9445",
+ "tabs": [
+  {
+   "tabname": "Giới thiệu",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Lên xe & Xuống xe",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Hai biểu tượng trên màn hình chính iPhone và màn CarPlay để phát lời chào, lời nhắc cho khách.\n\n- Bấm biểu tượng là phát, bấm lại là tắt, không cần mở ứng dụng.\n- Có sẵn file âm thanh mặc định cho Lên xe và Xuống xe.\n- Chọn file riêng trong Cài đặt → Âm thanh lên xe, xuống xe.\n- Đang mở nhạc thì nhạc nhỏ đi trong lúc phát.\n\nCài xong hãy respring, rồi rút dây xe cắm lại.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Tương thích",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- iOS 15.0 đến 16.7 (jailbreak RootHide).\n- iPhone 6s đến iPhone X. iPhone XS trở lên: chưa hỗ trợ đầy đủ.",
+     "useSpacing": true
+    }
+   ]
+  },
+  {
+   "tabname": "Thay đổi",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.1.0",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Bản đầu tiên trên nguồn này.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}
