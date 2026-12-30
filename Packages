@@ -9,16 +9,16 @@ Tag: compatible_min::ios15.0, compatible_max::ios16.7
 Icon: https://congthangbg.github.io/carplayauto-roothide/CydiaIcon.png
 SileoDepiction: https://congthangbg.github.io/carplayauto-roothide/depiction.json
 Architecture: iphoneos-arm64e
-Version: 1.6.39-55
+Version: 1.6.39-56
 Installed-Size: 1192
 Conflicts: com.congthang.ralenh
 Replaces: com.congthang.ralenh
 Provides: com.congthang.ralenh
-Filename: debs/CarplayAuto_1.6.39-55_roothide.deb
-Size: 1705862
-MD5sum: 96b9d8284ab92f877536e3cae8339340
-SHA1: 91b9890d2c0eb3172d75618aec63bce99d19699f
-SHA256: 9b5fb46c3d31803e05691c928bed304fd9e92949520cf24615890640acd73089
+Filename: debs/CarplayAuto_1.6.39-56_roothide.deb
+Size: 1711978
+MD5sum: 5c487c0867a24cbca64cf8c63d6c5739
+SHA1: 4b99aed9a4c5013f9bb584ccf5dd53233a1eab71
+SHA256: 9974f4ed99a48ffcef700fe680d7ac788f751ca48b6d3b4b394789856e3c749e
 
 Package: com.congthang.lenxuongxe
 Name: Lên xe & Xuống xe
