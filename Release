@@ -6,14 +6,14 @@ Codename: ios
 Architectures: iphoneos-arm64e
 Components: main
 Description: Nguon cai dat Carplay Auto RootHide
-Date: Wed, 30 Dec 2026 10:54:52 GMT
+Date: Thu, 31 Dec 2026 13:59:45 GMT
 MD5Sum:
- 189abdeb1ce10acfe3c12c66bf567c8f 1880 Packages
- fdfe49bfd9e8595e4aadfe8973cd9f08 939 Packages.gz
- dc529891a79bafecfa2408882bcaf485 1065 Packages.bz2
- 9a0b93b837bef69dc672fb4b481f6f63 980 Packages.xz
+ 5f9d0b812f352f0ace697dd85f990bb6 1913 Packages
+ 3bdf3657328e372521e421d80bc3407d 964 Packages.gz
+ b478055f3fb81426b44dd2fc4ffd6393 1086 Packages.bz2
+ 9bcbc92a27bcbadb3c6e803514b053d7 1004 Packages.xz
 SHA256:
- d6c81be274217fc79ddd92d17106a4f782176724c7d86fc155c19c96f7537094 1880 Packages
- a319bdef492fbd76f3ae2289679a04bacac7dc4cb91e7d1b32412fe05e6a3f89 939 Packages.gz
- 5af5927529b40d08a7b73367512fc80cd0e8fa00d9ebed27af3bc2b58cbfd72a 1065 Packages.bz2
- 37e950d8b3ef10195dec95a34fefb23220a92f33faf8412eef92afeafefe2189 980 Packages.xz
+ 584f9cf2eeba72d38fbcedfc319dcefab37e04ac82885923448be0273d8e5313 1913 Packages
+ 7341242262b731d94c5b260e927ae533c612095a37c2994c8816220a750a47d8 964 Packages.gz
+ d382a187758b05c16bc64b070fff05e5d2e5aff8281d9f6297759a87789f69e2 1086 Packages.bz2
+ 75ae0af812c778b98131dec2d866da19a95a676117b5b93d6604bc3c8ee03c73 1004 Packages.xz
